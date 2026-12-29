@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<GUI onOpen="onOpen" onClose="onClose">
+    <GuiElement profile="newLayer"/>
+    <Bitmap profile="dialogFullscreenBg" id="dialogBg" visible="false"/>
+    <GuiElement profile="fleetDialog" id="dialogElement" with="anchorMiddleCenter" position="460px -46px">
+        <ThreePartBitmap profile="fs25_dialogBgMiddle"/>
+        <ThreePartBitmap profile="fs25_dialogBgTop"/>
+        <ThreePartBitmap profile="fs25_dialogBgBottom"/>
+        <GuiElement profile="fs25_dialogContentContainer">
+            <GuiElement profile="fs25_menuHeaderPanel" absoluteSizeOffset="0px 0px">
+                <Bitmap profile="fs25_menuHeaderIconBg">
+                    <Bitmap profile="fs25_menuHeaderIcon" imageSliceId="gui.icon_vehicleDealer_machines"/>
+                </Bitmap>
+                <Text profile="fs25_menuHeaderTitle" text="Spray booth"/>
+            </GuiElement>
+            <RoundCorner profile="fleetPanelEdge" position="20px 630px" size="920px 150px"/>
+            <RoundCorner profile="fleetPanel" position="22px 632px" size="916px 146px"/>
+            <RoundCorner profile="fleetPicture" position="30px 640px" size="220px 130px"/>
+            <Bitmap profile="fleetMachine" position="75px 640px" size="130px 130px" id="machineImage"/>
+            <Text profile="fleetName" position="274px 740px" size="480px 28px" id="vehicleText"/>
+            <RoundCorner profile="fleetBadge" position="774px 745px" size="150px 18px" id="paintBadge"/>
+            <Text profile="fleetBadgeText" position="774px 745px" size="150px 18px" id="paintBadgeText"/>
+            <Bitmap profile="fleetLine" position="274px 705px" size="650px 1px"/>
+            <Text profile="fleetLabel" position="274px 708px" size="180px 24px" text="Brand"/>
+            <Text profile="fleetValue" position="460px 708px" size="464px 24px" id="infoText1"/>
+            <Bitmap profile="fleetLine" position="274px 673px" size="650px 1px"/>
+            <Text profile="fleetLabel" position="274px 676px" size="180px 24px" text="Paintwork found"/>
+            <Text profile="fleetValue" position="460px 676px" size="464px 24px" id="infoText2"/>
+            <Bitmap profile="fleetLine" position="274px 641px" size="650px 1px"/>
+            <Text profile="fleetLabel" position="274px 644px" size="180px 24px" text="Preview"/>
+            <Text profile="fleetValue" position="460px 644px" size="464px 24px" id="infoText3"/>
+            <RoundCorner profile="fleetPanelEdge" position="20px 520px" size="920px 100px"/>
+            <RoundCorner profile="fleetPanel" position="22px 522px" size="916px 96px"/>
+            <Bitmap profile="fleetIcon" position="36px 582px" size="28px 28px" id="liveryIcon"/>
+            <Text profile="fleetSection" position="74px 582px" size="560px 28px" text="Fleet livery"/>
+            <Bitmap profile="fleetLine" position="36px 574px" size="888px 2px"/>
+            <Text profile="fleetNote" position="640px 582px" size="284px 28px" text="Changes are saved as you make them"/>
+            <MultiTextOption profile="fleetOption" position="40px 530px" size="880px 36px" id="liveryOption" onClick="onClickLivery" focusInit="onOpen"/>
+            <RoundCorner profile="fleetPanelEdge" position="20px 334px" size="920px 176px"/>
+            <RoundCorner profile="fleetPanel" position="22px 336px" size="916px 172px"/>
+            <Bitmap profile="fleetIcon" position="36px 472px" size="28px 28px" id="coloursIcon"/>
+            <Text profile="fleetSection" position="74px 472px" size="560px 28px" text="Colours"/>
+            <Bitmap profile="fleetLine" position="36px 464px" size="888px 2px"/>
+            <RoundCorner profile="fleetRow" position="36px 419px" size="888px 36px"/>
+            <RoundCorner profile="fleetSwatch" position="46px 425px" size="40px 24px" id="partSwatch1"/>
+            <Text profile="fleetCell" position="102px 419px" size="180px 36px" text="Bodywork"/>
+            <Text profile="fleetStatus" position="292px 419px" size="180px 36px" id="partText1"/>
+            <RoundCorner profile="fleetPill" position="484px 428px" size="100px 18px"/>
+            <Text profile="fleetPillText" position="484px 426px" size="100px 22px" id="partCode1"/>
+            <Button profile="fleetButton" position="640px 423px" size="150px 28px" id="leaveButton1" onClick="onClickLeave">
+                <RoundCorner profile="fleetAction" position="0px 0px" size="150px 28px" id="leaveButton1Surface"/>
+                <Text profile="fleetButtonText" position="0px 0px" size="150px 28px" id="leaveButton1Text" text="Leave as it is"/>
+            </Button>
+            <Button profile="fleetButton" position="800px 423px" size="114px 28px" id="partButton1" onClick="onClickPart">
+                <RoundCorner profile="fleetAction" position="0px 0px" size="114px 28px" id="partButton1Surface"/>
+                <Text profile="fleetButtonText" position="0px 0px" size="114px 28px" id="partButton1Text" text="Change"/>
+            </Button>
+            <RoundCorner profile="fleetRow" position="36px 379px" size="888px 36px"/>
+            <RoundCorner profile="fleetSwatch" position="46px 385px" size="40px 24px" id="partSwatch2"/>
+            <Text profile="fleetCell" position="102px 379px" size="180px 36px" text="Second colour"/>
+            <Text profile="fleetStatus" position="292px 379px" size="180px 36px" id="partText2"/>
+            <RoundCorner profile="fleetPill" position="484px 388px" size="100px 18px"/>
+            <Text profile="fleetPillText" position="484px 386px" size="100px 22px" id="partCode2"/>
+            <Button profile="fleetButton" position="640px 383px" size="150px 28px" id="leaveButton2" onClick="onClickLeave">
+                <RoundCorner profile="fleetAction" position="0px 0px" size="150px 28px" id="leaveButton2Surface"/>
+                <Text profile="fleetButtonText" position="0px 0px" size="150px 28px" id="leaveButton2Text" text="Leave as it is"/>
+            </Button>
+            <Button profile="fleetButton" position="800px 383px" size="114px 28px" id="partButton2" onClick="onClickPart">
+                <RoundCorner profile="fleetAction" position="0px 0px" size="114px 28px" id="partButton2Surface"/>
+                <Text profile="fleetButtonText" position="0px 0px" size="114px 28px" id="partButton2Text" text="Change"/>
+            </Button>
+            <RoundCorner profile="fleetRow" position="36px 339px" size="888px 36px"/>
+            <RoundCorner profile="fleetSwatch" position="46px 345px" size="40px 24px" id="partSwatch3"/>
+            <Text profile="fleetCell" position="102px 339px" size="180px 36px" text="Wheels"/>
+            <Text profile="fleetStatus" position="292px 339px" size="180px 36px" id="partText3"/>
+            <RoundCorner profile="fleetPill" position="484px 348px" size="100px 18px"/>
+            <Text profile="fleetPillText" position="484px 346px" size="100px 22px" id="partCode3"/>
+            <Button profile="fleetButton" position="640px 343px" size="150px 28px" id="leaveButton3" onClick="onClickLeave">
+                <RoundCorner profile="fleetAction" position="0px 0px" size="150px 28px" id="leaveButton3Surface"/>
+                <Text profile="fleetButtonText" position="0px 0px" size="150px 28px" id="leaveButton3Text" text="Leave as it is"/>
+            </Button>
+            <Button profile="fleetButton" position="800px 343px" size="114px 28px" id="partButton3" onClick="onClickPart">
+                <RoundCorner profile="fleetAction" position="0px 0px" size="114px 28px" id="partButton3Surface"/>
+                <Text profile="fleetButtonText" position="0px 0px" size="114px 28px" id="partButton3Text" text="Change"/>
+            </Button>
+            <RoundCorner profile="fleetPanelEdge" position="20px 76px" size="920px 248px"/>
+            <RoundCorner profile="fleetPanel" position="22px 78px" size="916px 244px"/>
+            <Bitmap profile="fleetIcon" position="36px 286px" size="28px 28px" id="paletteIcon"/>
+            <Text profile="fleetSection" position="74px 286px" size="560px 28px" id="paletteText"/>
+            <Bitmap profile="fleetLine" position="36px 278px" size="888px 2px"/>
+            <Button profile="fleetButton" position="36px 224px" size="104px 42px" id="tile1" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch1"/>
+            </Button>
+            <Button profile="fleetButton" position="148px 224px" size="104px 42px" id="tile2" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch2"/>
+            </Button>
+            <Button profile="fleetButton" position="260px 224px" size="104px 42px" id="tile3" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch3"/>
+            </Button>
+            <Button profile="fleetButton" position="372px 224px" size="104px 42px" id="tile4" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch4"/>
+            </Button>
+            <Button profile="fleetButton" position="484px 224px" size="104px 42px" id="tile5" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch5"/>
+            </Button>
+            <Button profile="fleetButton" position="596px 224px" size="104px 42px" id="tile6" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch6"/>
+            </Button>
+            <Button profile="fleetButton" position="708px 224px" size="104px 42px" id="tile7" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch7"/>
+            </Button>
+            <Button profile="fleetButton" position="820px 224px" size="104px 42px" id="tile8" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch8"/>
+            </Button>
+            <Button profile="fleetButton" position="36px 178px" size="104px 42px" id="tile9" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch9"/>
+            </Button>
+            <Button profile="fleetButton" position="148px 178px" size="104px 42px" id="tile10" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch10"/>
+            </Button>
+            <Button profile="fleetButton" position="260px 178px" size="104px 42px" id="tile11" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch11"/>
+            </Button>
+            <Button profile="fleetButton" position="372px 178px" size="104px 42px" id="tile12" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch12"/>
+            </Button>
+            <Button profile="fleetButton" position="484px 178px" size="104px 42px" id="tile13" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch13"/>
+            </Button>
+            <Button profile="fleetButton" position="596px 178px" size="104px 42px" id="tile14" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch14"/>
+            </Button>
+            <Button profile="fleetButton" position="708px 178px" size="104px 42px" id="tile15" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch15"/>
+            </Button>
+            <Button profile="fleetButton" position="820px 178px" size="104px 42px" id="tile16" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch16"/>
+            </Button>
+            <Button profile="fleetButton" position="36px 132px" size="104px 42px" id="tile17" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch17"/>
+            </Button>
+            <Button profile="fleetButton" position="148px 132px" size="104px 42px" id="tile18" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch18"/>
+            </Button>
+            <Button profile="fleetButton" position="260px 132px" size="104px 42px" id="tile19" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch19"/>
+            </Button>
+            <Button profile="fleetButton" position="372px 132px" size="104px 42px" id="tile20" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch20"/>
+            </Button>
+            <Button profile="fleetButton" position="484px 132px" size="104px 42px" id="tile21" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch21"/>
+            </Button>
+            <Button profile="fleetButton" position="596px 132px" size="104px 42px" id="tile22" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch22"/>
+            </Button>
+            <Button profile="fleetButton" position="708px 132px" size="104px 42px" id="tile23" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch23"/>
+            </Button>
+            <Button profile="fleetButton" position="820px 132px" size="104px 42px" id="tile24" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch24"/>
+            </Button>
+            <Button profile="fleetButton" position="36px 86px" size="104px 42px" id="tile25" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch25"/>
+            </Button>
+            <Button profile="fleetButton" position="148px 86px" size="104px 42px" id="tile26" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch26"/>
+            </Button>
+            <Button profile="fleetButton" position="260px 86px" size="104px 42px" id="tile27" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch27"/>
+            </Button>
+            <Button profile="fleetButton" position="372px 86px" size="104px 42px" id="tile28" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch28"/>
+            </Button>
+            <Button profile="fleetButton" position="484px 86px" size="104px 42px" id="tile29" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch29"/>
+            </Button>
+            <Button profile="fleetButton" position="596px 86px" size="104px 42px" id="tile30" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch30"/>
+            </Button>
+            <Button profile="fleetButton" position="708px 86px" size="104px 42px" id="tile31" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch31"/>
+            </Button>
+            <Button profile="fleetButton" position="820px 86px" size="104px 42px" id="tile32" onClick="onClickTile">
+                <RoundCorner profile="fleetEdge" position="0px 0px" size="104px 42px"/>
+                <RoundCorner profile="fleetSwatch" position="3px 3px" size="98px 36px" id="tileSwatch32"/>
+            </Button>
+            <RoundCorner profile="fleetNoticeEdge" position="20px 16px" size="920px 50px"/>
+            <RoundCorner profile="fleetNotice" position="22px 18px" size="916px 46px"/>
+            <Text profile="fleetNoticeHead" position="40px 18px" size="300px 46px" text="Out of use for 4 hours"/>
+            <Text profile="fleetNoticeText" position="340px 18px" size="584px 46px" id="noticeText"/>
+        </GuiElement>
+        <BoxLayout profile="fs25_dialogButtonBox">
+            <Button profile="buttonOK" text="Spray it (4 hours)" onClick="onClickOk" id="sprayButton"/>
+            <Button profile="buttonExtra1" text="Rename livery" onClick="onClickRename"/>
+            <Button profile="buttonActivate" text="Its own colours" onClick="onClickOwn" id="ownButton"/>
+            <Button profile="buttonBack" text="$l10n_button_close" onClick="onClickBack"/>
+        </BoxLayout>
+    </GuiElement>
+    <GuiProfiles>
+        <Profile name="fleetDialog" extends="fs25_dialogBg"><size value="960px 856px"/></Profile>
+        <Profile name="fleetName" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><textSize value="22px"/><textColor value="0.8513 0.8513 0.8513 1"/><textFocusedColor value="0.8513 0.8513 0.8513 1"/><textHighlightedColor value="0.8513 0.8513 0.8513 1"/><textSelectedColor value="0.8513 0.8513 0.8513 1"/><textAlignment value="left"/><textVerticalAlignment value="middle"/><textBold value="true"/><textLayoutMode value="resize"/></Profile>
+        <Profile name="fleetSection" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><textSize value="16px"/><textColor value="0.8513 0.8513 0.8513 1"/><textFocusedColor value="0.8513 0.8513 0.8513 1"/><textHighlightedColor value="0.8513 0.8513 0.8513 1"/><textSelectedColor value="0.8513 0.8513 0.8513 1"/><textAlignment value="left"/><textVerticalAlignment value="middle"/><textBold value="true"/><textUpperCase value="true"/></Profile>
+        <Profile name="fleetLabel" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><textSize value="11px"/><textColor value="0.40 0.40 0.40 1"/><textFocusedColor value="0.40 0.40 0.40 1"/><textHighlightedColor value="0.40 0.40 0.40 1"/><textSelectedColor value="0.40 0.40 0.40 1"/><textAlignment value="left"/><textVerticalAlignment value="middle"/><textBold value="true"/><textUpperCase value="true"/></Profile>
+        <Profile name="fleetValue" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><textSize value="12px"/><textColor value="0.8513 0.8513 0.8513 1"/><textFocusedColor value="0.8513 0.8513 0.8513 1"/><textHighlightedColor value="0.8513 0.8513 0.8513 1"/><textSelectedColor value="0.8513 0.8513 0.8513 1"/><textAlignment value="left"/><textVerticalAlignment value="middle"/></Profile>
+        <Profile name="fleetCell" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><textSize value="14px"/><textColor value="0.8513 0.8513 0.8513 1"/><textFocusedColor value="0.8513 0.8513 0.8513 1"/><textHighlightedColor value="0.8513 0.8513 0.8513 1"/><textSelectedColor value="0.8513 0.8513 0.8513 1"/><textAlignment value="left"/><textVerticalAlignment value="middle"/></Profile>
+        <Profile name="fleetStatus" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><textSize value="14px"/><textColor value="0.4878 0.7893 0.0564 1"/><textFocusedColor value="0.4878 0.7893 0.0564 1"/><textHighlightedColor value="0.4878 0.7893 0.0564 1"/><textSelectedColor value="0.4878 0.7893 0.0564 1"/><textAlignment value="left"/><textVerticalAlignment value="middle"/></Profile>
+        <Profile name="fleetPillText" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><textSize value="12px"/><textColor value="0.8513 0.8513 0.8513 1"/><textFocusedColor value="0.8513 0.8513 0.8513 1"/><textHighlightedColor value="0.8513 0.8513 0.8513 1"/><textSelectedColor value="0.8513 0.8513 0.8513 1"/><textAlignment value="center"/><textVerticalAlignment value="middle"/></Profile>
+        <Profile name="fleetBadgeText" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><textSize value="10px"/><textColor value="1 1 1 1"/><textFocusedColor value="1 1 1 1"/><textHighlightedColor value="1 1 1 1"/><textSelectedColor value="1 1 1 1"/><textAlignment value="center"/><textVerticalAlignment value="middle"/><textBold value="true"/></Profile>
+        <Profile name="fleetNote" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><textSize value="11px"/><textColor value="0.40 0.40 0.40 1"/><textFocusedColor value="0.40 0.40 0.40 1"/><textHighlightedColor value="0.40 0.40 0.40 1"/><textSelectedColor value="0.40 0.40 0.40 1"/><textAlignment value="right"/><textVerticalAlignment value="middle"/></Profile>
+        <Profile name="fleetNoticeHead" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><textSize value="18px"/><textColor value="1 0.52 0.02 1"/><textFocusedColor value="1 0.52 0.02 1"/><textHighlightedColor value="1 0.52 0.02 1"/><textSelectedColor value="1 0.52 0.02 1"/><textAlignment value="left"/><textVerticalAlignment value="middle"/><textBold value="true"/><textUpperCase value="true"/></Profile>
+        <Profile name="fleetNoticeText" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><textSize value="14px"/><textColor value="0.8513 0.8513 0.8513 1"/><textFocusedColor value="0.8513 0.8513 0.8513 1"/><textHighlightedColor value="0.8513 0.8513 0.8513 1"/><textSelectedColor value="0.8513 0.8513 0.8513 1"/><textAlignment value="right"/><textVerticalAlignment value="middle"/><textMaxNumLines value="2"/></Profile>
+        <Profile name="fleetNoticeEdge" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><color value="1 0.52 0.02 1"/><cornerSize value="0.3"/></Profile>
+        <Profile name="fleetNotice" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><color value="0.03 0.017 0.004 1"/><cornerSize value="0.28"/></Profile>
+        <Profile name="fleetPanelEdge" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><color value="0.02217 0.02315 0.02029 1"/><cornerSize value="0.2"/></Profile>
+        <Profile name="fleetPanel" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><color value="0.01521 0.01521 0.01444 1"/><cornerSize value="0.18"/></Profile>
+        <Profile name="fleetPicture" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><color value="0.004 0.004 0.004 1"/><cornerSize value="0.12"/></Profile>
+        <Profile name="fleetRow" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><color value="0.025 0.025 0.025 0.98"/><cornerSize value="0.2"/></Profile>
+        <Profile name="fleetPill" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><color value="0.015 0.015 0.015 0.98"/><cornerSize value="0.4"/></Profile>
+        <Profile name="fleetBadge" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><color value="0.10 0.24 0.07 1"/><cornerSize value="0.4"/></Profile>
+        <Profile name="fleetSwatch" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><color value="1 1 1 1"/><cornerSize value="0.16"/></Profile>
+        <Profile name="fleetEdge" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><color value="0.075 0.075 0.07 1"/><cornerSize value="0.18"/><colorFocused value="$preset_fs25_colorMainHighlight"/><colorHighlighted value="$preset_fs25_colorMainHighlight"/><colorPressed value="$preset_fs25_colorMainHighlight"/><colorSelected value="$preset_fs25_colorMainHighlight"/></Profile>
+        <Profile name="fleetAction" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><color value="0.075 0.075 0.07 1"/><cornerSize value="0.16"/><colorFocused value="$preset_fs25_colorMainHighlight"/><colorHighlighted value="$preset_fs25_colorMainHighlight"/><colorPressed value="$preset_fs25_colorMainHighlight"/><colorSelected value="$preset_fs25_colorMainHighlight"/></Profile>
+        <Profile name="fleetLine" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><imageSliceId value="gui.colorPreset"/><imageColor value="0.086 0.086 0.094 1"/></Profile>
+        <Profile name="fleetIcon" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><size value="28px 28px"/><imageSize value="64 64"/><imageSliceId value="noSlice"/><imageUVs value="0 0 1 1"/><imageColor value="1 1 1 1"/></Profile>
+        <Profile name="fleetMachine" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><imageSliceId value="noSlice"/><imageColor value="1 1 1 1"/></Profile>
+        <Profile name="fleetButton" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><focusOnHighlight value="true"/><updateChildrenState value="true"/><imageColor value="0 0 0 0"/><imageFocusedColor value="0 0 0 0"/><imageHighlightedColor value="0 0 0 0"/><imagePressedColor value="0 0 0 0"/><imageSelectedColor value="0 0 0 0"/><imageDisabledColor value="0 0 0 0"/></Profile>
+        <Profile name="fleetButtonText" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><textSize value="10px"/><textColor value="0.8513 0.8513 0.8513 1"/><textFocusedColor value="0.8513 0.8513 0.8513 1"/><textHighlightedColor value="0.8513 0.8513 0.8513 1"/><textSelectedColor value="0.8513 0.8513 0.8513 1"/><textAlignment value="center"/><textVerticalAlignment value="middle"/><textBold value="true"/><textUpperCase value="true"/></Profile>
+        <Profile name="fleetOption" extends="fs25_multiTextOption"><anchors value="0 0 0 0"/><pivot value="0 0"/><defaultProfileText value="fleetOptionText"/></Profile>
+        <Profile name="fleetOptionText" extends="baseReference"><anchors value="0 0 0 0"/><pivot value="0 0"/><position value="40px 0px"/><size value="800px 36px"/><textSize value="16px"/><textBold value="true"/><textColor value="$preset_fs25_colorMainLight"/><textFocusedColor value="$preset_fs25_colorMainLight"/><textHighlightedColor value="$preset_fs25_colorMainLight"/><textSelectedColor value="$preset_fs25_colorMainLight"/><textAlignment value="center"/><textVerticalAlignment value="middle"/></Profile>
+    </GuiProfiles>
+</GUI>

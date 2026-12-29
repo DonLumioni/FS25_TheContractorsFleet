@@ -1,0 +1,4 @@
+# finished mods stay out of the repository
+*.zip
+*.ttf
+__pycache__/

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<modDesc descVersion="116">
+    <author>DonLumioni</author>
+    <version>0.0.3.0</version>
+    <title><en>The Contractors Fleet</en></title>
+    <description><en>Take a trailer or a machine into the spray booth of a workshop from The Contractors Yard and have it sprayed in your fleet colours. A job takes four hours, and the machine is out of use until it is done. Works on the game's own machines and on those of other mods. Choose the colours from a palette and keep up to six liveries. TEST VERSION: colours only, no logo yet.</en></description>
+    <iconFilename>icon.dds</iconFilename>
+    <multiplayer supported="true"/>
+    <extraSourceFiles>
+        <sourceFile filename="scripts/FleetPaint.lua"/>
+        <sourceFile filename="scripts/FleetScheme.lua"/>
+        <sourceFile filename="scripts/FleetPaintEvent.lua"/>
+        <sourceFile filename="scripts/FleetPaintDialog.lua"/>
+        <sourceFile filename="scripts/FleetBooth.lua"/>
+    </extraSourceFiles>
+    <specializations>
+        <specialization name="fleetPaint" className="VehicleFleetPaint" filename="scripts/VehicleFleetPaint.lua"/>
+    </specializations>
+</modDesc>
