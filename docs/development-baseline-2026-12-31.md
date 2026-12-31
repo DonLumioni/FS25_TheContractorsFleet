@@ -1,3 +1,3 @@
 # Development baseline — 2026-12-31
 
-Latest GitHub source build **0.0.3.0**, spray-booth fleet painting. No newer test ZIP located. Confirm package and in-game acceptance before any new release.
+Latest test build **0.0.3.1** (0.0.3.0 with a new icon), see [review-0.0.3.1.md](review-0.0.3.1.md). In-game acceptance comes before any release.
