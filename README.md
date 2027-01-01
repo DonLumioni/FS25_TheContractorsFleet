@@ -1,5 +1,7 @@
 # The Contractors Fleet (FS25)
 
+> **Development status — 1 January 2027:** installed test package **0.0.3.1** (12 files; SHA-256 `23c7d637aaebfc4ffa1d680924499e0f4ac61796a37800fb97571c062018ceb0`). [Review branch `review/fleet-0.0.3.1`](https://github.com/DonLumioni/FS25_TheContractorsFleet/tree/review/fleet-0.0.3.1), commit `0e80a5757f2f`. This is a development snapshot, not a release or game acceptance. The default-branch sources and release history below remain historical until promoted. 
+
 Spray your trailers and machines in your own fleet colours in Farming Simulator 25 (PC). Take one into the spray booth of a workshop from The Contractors Yard, choose the colours and leave it there for four hours. Publisher: DonLumioni.
 
 **Version 0.0.3.0, an early test version. There is no release to download yet.**
